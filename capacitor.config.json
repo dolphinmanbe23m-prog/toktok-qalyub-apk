@@ -1,0 +1,12 @@
+{
+  "appId": "com.toktokqalyub.customer",
+  "appName": "تومتوك قليوب",
+  "webDir": "www",
+  "server": {
+    "url": "https://toktok-qalyub-go.base44.app/customer",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
